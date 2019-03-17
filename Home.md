@@ -148,7 +148,7 @@ Building the larger (LS65) microscope
 
 To make the larger (LS65) microscope, the same instructions need to be followed with some minor changes and additions. Moreover, another set of the 3D printed parts are needed (described later). Most of the 3D printed parts are different than the ones for the smaller microscope. The parts are bigger and thus are taking longer to print. As before, all the details about the structure and the parts can be found in the Richard Bowman’s GitHub repository [1]. Fig. 12 shows both SS and LS65 microscopes standing side by side.
 
-
+![](https://1.bp.blogspot.com/-U2Y2OczRd5k/XI40irVr1II/AAAAAAAAADA/_iKM165HYrktheifQAN_eIAQ1qUUcNcSQCEwYBhgL/s1600/image11.jpg)
 
 Fig. 12: Smaller SS (left) and larger LS65 (right) OpenFlexure microscopes. The LS65 microscope is missing sample clips (used in the SS microscope).
 Extra equipment list:
@@ -177,6 +177,8 @@ Changes to the method:
 Step 5 (assembling the illumination module):
 Illumination head should be slid on to the dovetail mount on the illumination arm as shown below in Fig. 13.
 
+![](https://2.bp.blogspot.com/-hfYCAbHQtqQ/XI41B4SuCCI/AAAAAAAAADE/mivUNSdsB8cw9ryC95PaYelmahDh-Jx3ACLcBGAs/s1600/image13.jpg)
+
 Fig. 13: Illumination head.
 The LED is then placed in the head.
 
@@ -185,6 +187,7 @@ The optics module for the larger microscope looks a bit different comparing to t
 The M3 nut is placed in the small pocket on the side of the optics module which can be seen in Fig. 14 (1)).
 The 8mm M3 screw is then screwed in this nut through the hole that was specifically designed for this as seen below in Fig. 14 (2)).
 
+![](https://1.bp.blogspot.com/-TDoEOUjJKjM/XI41ImTAdVI/AAAAAAAAADI/Iea0fx7eulQ2m8P-prfwOc_HDsy1hGmvwCLcBGAs/s1600/image14.jpg)
 
 Fig. 14: The top of the LS65 optics module. 1 – a pocket for M3 nut, 2 – a hole for M3 screw.
 
